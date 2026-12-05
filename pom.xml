@@ -64,7 +64,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
       <dependency>
         <groupId>io.jenkins.tools.bom</groupId>
         <artifactId>bom-${jenkins.baseline}.x</artifactId>
-        <version>7401.vf0f166b_7fd69</version>
+        <version>7436.v02974117228b_</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
